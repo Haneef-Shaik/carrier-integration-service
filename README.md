@@ -2,8 +2,7 @@
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue)](https://www.typescriptlang.org/)
 [![Next.js](https://img.shields.io/badge/Next.js-15-black)](https://nextjs.org/)
-[![Tests](https://img.shields.io/badge/tests-48%20passing-success)](.)
-[![Demo Mode](https://img.shields.io/badge/demo-available-orange)](.)
+[![Demo Mode](https://img.shields.io/badge/demo-available-orange)](https://cybership.haneef.in/)
 
 A production-ready, extensible shipping carrier integration service built with **Next.js 15, TypeScript, and modern best practices**. This service wraps the UPS Rating API to fetch real-time shipping rates and is architected to easily support additional carriers (FedEx, USPS, DHL) and operations (label generation, tracking, address validation).
 
